@@ -2,6 +2,8 @@
 
 Neon arcade pinball — Hyperdrive edition.
 
+**[▶ Play online](https://barkinspider.github.io/pinball/pinBall.html)**
+
 Part of the [Chateau Lake game collection](http://oracle.inetd.com/GAMES/) — coded by Qwen4 on a home PC using Basalt and Strata.
 
 ## Run
