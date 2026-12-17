@@ -1,13 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
-injectIntoGlobalHook(window);
-window.$RefreshReg$ = () => {};
-window.$RefreshSig$ = () => (type) => type;</script>
-
-  <script type="module" src="/@vite/client"></script>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>HYPERDRIVE // Neon Arcade Pinball</title>
@@ -668,7 +661,7 @@ window.$RefreshSig$ = () => (type) => type;</script>
       <div class="key-list">
         <div class="key-row"><span>Left Flipper</span><span class="kbd">Z / A / ◀</span></div>
         <div class="key-row"><span>Right Flipper</span><span class="kbd">/ / D / ▶</span></div>
-        <div class="key-row"><span>Pull Plunger</span><span class="kbd">SPACE / ▼</span></div>
+        <div class="key-row"><span>Pull Plunger</span><span class="kbd">SPACE / S / ▼</span></div>
         <div class="key-row"><span>Table Nudge</span><span class="kbd">W / ▲ / SHIFT</span></div>
         <div class="key-row"><span>Lane Shift</span><span class="kbd">FLIPPERS</span></div>
         <div class="key-row"><span>Pause / Mute</span><span class="kbd">P / M</span></div>
@@ -2969,6 +2962,7 @@ window.$RefreshSig$ = () => (type) => type;</script>
         break;
       case 'Space':
       case 'ArrowDown':
+      case 'KeyS':
       case 'Enter':
         setPlungerPull(true);
         break;
@@ -3004,6 +2998,7 @@ window.$RefreshSig$ = () => (type) => type;</script>
         break;
       case 'Space':
       case 'ArrowDown':
+      case 'KeyS':
       case 'Enter':
         setPlungerPull(false);
         break;
