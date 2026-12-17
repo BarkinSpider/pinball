@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>HYPERDRIVE // Neon Arcade Pinball</title>
+<title>HYPERDRIVE // Neon Arcade Pinball v1.1.0</title>
 <style>
   :root {
     --bg-deep: #060711;
@@ -540,6 +540,18 @@
     color: #ffe680;
   }
 
+  .hint-line {
+    margin-top: 6px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #8fa3d9;
+    text-align: center;
+    flex-shrink: 0;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
   @media (max-width: 980px) {
     .side-panel {
       display: none;
@@ -560,7 +572,7 @@
   <aside class="side-panel">
     <div class="panel-card brand-header">
       <h1 class="brand-title">HYPERDRIVE</h1>
-      <div class="brand-sub">Cybernetic Pinball</div>
+      <div class="brand-sub">Cybernetic Pinball v1.1.0</div>
     </div>
 
     <div class="panel-card">
@@ -626,7 +638,7 @@
         <div class="glass-sheen"></div>
 
         <div class="overlay" id="overlay">
-          <div class="overlay-badge" id="overlayBadge">ARCADE EDITION</div>
+          <div class="overlay-badge" id="overlayBadge">ARCADE EDITION v1.1.0</div>
           <h2 class="overlay-title" id="overlayTitle">HYPERDRIVE</h2>
           <p class="overlay-subtitle" id="overlaySub">
             Rip the left orbit spinner, knock down the CYBR drop targets, and lock balls in the Warp Core to ignite 3-Ball Multiball.
@@ -651,6 +663,7 @@
         <button class="ctrl-pad launch" id="btnLaunch">HOLD LAUNCH</button>
         <button class="ctrl-pad" id="btnRight">(/) RIGHT ▶</button>
       </div>
+      <div class="hint-line">TOUCH: TAP LEFT/RIGHT SIDE OF TABLE = FLIPPERS · BOTTOM-RIGHT CORNER = LAUNCH · OR USE BUTTONS ABOVE</div>
     </div>
   </main>
 
